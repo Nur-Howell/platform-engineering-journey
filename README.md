@@ -3,7 +3,7 @@
 ![Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Docker](https://img.shields.io/badge/Container-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active_Learning-blue?style=for-the-badge&logo=git)
-![Roadmap Stage](https://img.shields.io/badge/Roadmap_Stage-Auth_&_Docker-blueviolet?style=for-the-badge&logo=roadmapdotsh)
+![Roadmap Stage](https://img.shields.io/badge/Roadmap_Stage-Docker_&_IT_Automation-blueviolet?style=for-the-badge&logo=roadmapdotsh)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 
@@ -41,6 +41,16 @@ Below are the respective sections from the roadmap that I have done.
 
 ### Containerization (Docker)
 - **Fundamentals:** Container Architecture, Images & Layers, Dockerfile Optimization, Multi-Stage Builds
+- **Storage & State Persistence:** Volumes, Bind Mounts, `tmpfs` Mounts, Data Persistence Strategies
+- **Networking & Service Discovery:** Bridge & Host Networks, User-Defined Networks, Container DNS Resolution, Port Mapping
+- **Runtime Operations:** Container Lifecycle Management, Resource Constraints (CPU/Memory), Logging & Debugging (`exec`, `logs`, `inspect`), Restart Policies
+
+---
+
+### IT Automation Development
+- **Focus:** Applying software development and scripting practices to build practical, reusable tooling that streamlines day-to-day workflows for Technical Support Specialists (TSS).
+- **Support Tooling & Diagnostics:** Developing read-only diagnostic utilities, automated troubleshooting checks, and root-cause analysis helpers to reduce ticket resolution time.
+- **Operational Automation:** Creating scripts and lightweight internal tools to standardize repetitive branch, peripheral, and workstation support tasks.
 
 ## Activity Analytics
 
